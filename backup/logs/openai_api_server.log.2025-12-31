@@ -1,0 +1,115 @@
+2025-12-30 14:15:21 | ERROR | stderr | INFO:     Started server process [145540]
+2025-12-30 14:15:21 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-30 14:15:21 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-30 14:15:21 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-30 14:19:36 | INFO | stdout | INFO:     127.0.0.1:35932 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-30 16:08:56 | ERROR | stderr | INFO:     Started server process [149001]
+2025-12-30 16:08:56 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-30 16:08:56 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-30 16:08:56 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-30 16:20:01 | ERROR | stderr | INFO:     Started server process [149546]
+2025-12-30 16:20:01 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-30 16:20:01 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-30 16:20:01 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-30 16:47:10 | ERROR | stderr | INFO:     Started server process [150090]
+2025-12-30 16:47:10 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-30 16:47:10 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-30 16:47:10 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-30 16:51:31 | ERROR | stderr | INFO:     Started server process [150587]
+2025-12-30 16:51:31 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-30 16:51:31 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-30 16:51:31 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-30 16:56:16 | ERROR | stderr | INFO:     Started server process [151035]
+2025-12-30 16:56:16 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-30 16:56:16 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-30 16:56:16 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-30 16:58:22 | ERROR | stderr | INFO:     Started server process [151525]
+2025-12-30 16:58:22 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-30 16:58:22 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-30 16:58:22 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-30 17:01:15 | ERROR | stderr | INFO:     Started server process [151954]
+2025-12-30 17:01:15 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-30 17:01:15 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-30 17:01:15 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-30 17:03:32 | ERROR | stderr | INFO:     Started server process [152479]
+2025-12-30 17:03:32 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-30 17:03:32 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-30 17:03:32 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-30 17:04:10 | ERROR | stderr | INFO:     Shutting down
+2025-12-30 17:08:17 | ERROR | stderr | INFO:     Started server process [152924]
+2025-12-30 17:08:17 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-30 17:08:17 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-30 17:08:17 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-31 09:08:21 | ERROR | stderr | INFO:     Started server process [154359]
+2025-12-31 09:08:21 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-31 09:08:21 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-31 09:08:21 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-31 09:16:12 | INFO | stdout | INFO:     127.0.0.1:35234 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-31 09:16:42 | INFO | stdout | INFO:     127.0.0.1:40234 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-31 09:18:32 | ERROR | stderr | INFO:     Started server process [155425]
+2025-12-31 09:18:32 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-31 09:18:32 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-31 09:18:32 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-31 09:19:15 | INFO | stdout | INFO:     127.0.0.1:50022 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-31 09:19:30 | INFO | stdout | INFO:     127.0.0.1:59466 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-31 09:34:04 | INFO | stdout | INFO:     127.0.0.1:43100 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-31 09:58:10 | ERROR | stderr | INFO:     Started server process [156747]
+2025-12-31 09:58:10 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-31 09:58:10 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-31 09:58:10 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-31 10:10:48 | INFO | stdout | INFO:     127.0.0.1:43842 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-31 10:31:55 | ERROR | stderr | INFO:     Started server process [157702]
+2025-12-31 10:31:55 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-31 10:31:55 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-31 10:31:55 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-31 10:33:32 | INFO | stdout | INFO:     127.0.0.1:52440 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-31 10:52:43 | ERROR | stderr | INFO:     Started server process [158372]
+2025-12-31 10:52:43 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-31 10:52:43 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-31 10:52:43 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-31 10:54:44 | INFO | stdout | INFO:     127.0.0.1:55760 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-31 10:58:46 | INFO | stdout | INFO:     127.0.0.1:36112 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-31 11:35:08 | ERROR | stderr | INFO:     Started server process [159170]
+2025-12-31 11:35:08 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-31 11:35:08 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-31 11:35:08 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-31 11:40:13 | ERROR | stderr | INFO:     Started server process [159722]
+2025-12-31 11:40:13 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-31 11:40:13 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-31 11:40:13 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-31 11:41:32 | INFO | stdout | INFO:     127.0.0.1:40740 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-31 14:32:20 | ERROR | stderr | INFO:     Started server process [162879]
+2025-12-31 14:32:20 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-31 14:32:20 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-31 14:32:20 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-31 14:52:26 | ERROR | stderr | INFO:     Started server process [163576]
+2025-12-31 14:52:26 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-31 14:52:26 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-31 14:52:26 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-31 14:57:18 | ERROR | stderr | INFO:     Started server process [164026]
+2025-12-31 14:57:18 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-31 14:57:18 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-31 14:57:18 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-31 14:58:45 | ERROR | stderr | INFO:     Started server process [164501]
+2025-12-31 14:58:45 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-31 14:58:45 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-31 14:58:45 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-31 15:06:11 | ERROR | stderr | INFO:     Started server process [164979]
+2025-12-31 15:06:11 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-31 15:06:11 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-31 15:06:11 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-31 15:07:31 | INFO | stdout | INFO:     127.0.0.1:56270 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-31 15:08:18 | INFO | stdout | INFO:     127.0.0.1:59724 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-31 15:10:34 | INFO | stdout | INFO:     127.0.0.1:43418 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-31 15:11:40 | INFO | stdout | INFO:     127.0.0.1:47564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-31 15:14:02 | ERROR | stderr | INFO:     Started server process [165607]
+2025-12-31 15:14:02 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-31 15:14:02 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-31 15:14:02 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-31 15:14:57 | INFO | stdout | INFO:     127.0.0.1:32796 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-31 15:15:27 | INFO | stdout | INFO:     127.0.0.1:42338 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2025-12-31 15:18:22 | ERROR | stderr | INFO:     Started server process [166159]
+2025-12-31 15:18:22 | ERROR | stderr | INFO:     Waiting for application startup.
+2025-12-31 15:18:22 | ERROR | stderr | INFO:     Application startup complete.
+2025-12-31 15:18:22 | ERROR | stderr | INFO:     Uvicorn running on http://0.0.0.0:20000 (Press CTRL+C to quit)
+2025-12-31 15:20:11 | INFO | stdout | INFO:     127.0.0.1:39446 - "POST /v1/chat/completions HTTP/1.1" 200 OK

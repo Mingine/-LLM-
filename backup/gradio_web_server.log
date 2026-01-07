@@ -1,0 +1,14 @@
+2025-12-30 10:25:19 | INFO | gradio_web_server | args: Namespace(host='127.0.0.1', port=None, share=False, controller_url='http://localhost:21001', concurrency_count=10, model_list_mode='once', moderate=False, show_terms_of_use=False, add_chatgpt=False, add_claude=False, add_palm=False, register_openai_compatible_models=None, gradio_auth_path=None, gradio_root_path=None)
+2025-12-30 10:25:19 | INFO | gradio_web_server | Models: ['qwen-1_8b-cm']
+2025-12-30 10:25:19 | INFO | stdout | Running on local URL:  http://127.0.0.1:7860
+2025-12-30 10:25:19 | INFO | stdout | 
+2025-12-30 10:25:19 | INFO | stdout | To create a public link, set `share=True` in `launch()`.
+2025-12-30 10:25:20 | INFO | stdout | IMPORTANT: You are using gradio version 3.42.0, however version 4.44.1 is available, please upgrade.
+2025-12-30 10:25:20 | INFO | stdout | --------
+2025-12-30 10:25:30 | INFO | gradio_web_server | load_demo. ip: 127.0.0.1. params: {}
+2025-12-30 10:25:48 | INFO | gradio_web_server | add_text. ip: 127.0.0.1. len: 7
+2025-12-30 10:25:48 | INFO | gradio_web_server | bot_response. ip: 127.0.0.1
+2025-12-30 10:25:48 | INFO | gradio_web_server | model_name: qwen-1_8b-cm, worker_addr: http://127.0.0.1:8080
+2025-12-30 10:25:48 | INFO | gradio_web_server | ==== request ====
+{'model': 'qwen-1_8b-cm', 'prompt': '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nwho r u<|im_end|>\n<|im_start|>assistant\n', 'temperature': 0.7, 'repetition_penalty': 1.0, 'top_p': 1.0, 'max_new_tokens': 1024, 'stop': '<|endoftext|>', 'stop_token_ids': [151643, 151644, 151645], 'echo': False}
+2025-12-30 10:25:51 | INFO | gradio_web_server | As an AI language model, I don't have a physical presence, but I exist entirely in digital form. I was built by Alibaba Cloud, which is a state-owned enterprise. I can help with various types of questions and provide information on various topics. Is there anything specific you'd like to know?

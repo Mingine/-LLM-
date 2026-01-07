@@ -1,0 +1,71 @@
+2025-12-30 10:23:50 | INFO | openai_api_server | args: Namespace(host='127.0.0.1', port=8000, controller_address='http://localhost:21001', allow_credentials=False, allowed_origins=['*'], allowed_methods=['*'], allowed_headers=['*'], api_keys=None, ssl=False)
+2025-12-30 10:23:50 | ERROR | stderr | [32mINFO[0m:     Started server process [[36m142090[0m]
+2025-12-30 10:23:50 | ERROR | stderr | [32mINFO[0m:     Waiting for application startup.
+2025-12-30 10:23:50 | ERROR | stderr | [32mINFO[0m:     Application startup complete.
+2025-12-30 10:23:50 | ERROR | stderr | [32mINFO[0m:     Uvicorn running on [1mhttp://127.0.0.1:8000[0m (Press CTRL+C to quit)
+2025-12-30 10:24:24 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33652 - "[1mGET /docs HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:00:05 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42678 - "[1mGET /docs HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:00:08 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42678 - "[1mGET /openapi.json HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:05:25 | INFO | stdout | [32mINFO[0m:     127.0.0.1:36398 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [31m400 Bad Request[0m
+2025-12-30 11:06:25 | INFO | openai_api_server | args: Namespace(host='127.0.0.1', port=8000, controller_address='http://localhost:21001', allow_credentials=False, allowed_origins=['*'], allowed_methods=['*'], allowed_headers=['*'], api_keys=None, ssl=False)
+2025-12-30 11:06:25 | ERROR | stderr | [32mINFO[0m:     Started server process [[36m143218[0m]
+2025-12-30 11:06:25 | ERROR | stderr | [32mINFO[0m:     Waiting for application startup.
+2025-12-30 11:06:25 | ERROR | stderr | [32mINFO[0m:     Application startup complete.
+2025-12-30 11:06:25 | ERROR | stderr | [32mINFO[0m:     Uvicorn running on [1mhttp://127.0.0.1:8000[0m (Press CTRL+C to quit)
+2025-12-30 11:06:37 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33010 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:08:12 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54462 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:08:14 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54462 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:08:16 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54462 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:08:20 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54462 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:08:29 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54462 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:12:26 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42880 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:27 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50520 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:28 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50520 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:31 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50520 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:32 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50520 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:33 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50520 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:35 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50520 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:36 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50520 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:39 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50520 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:42 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50520 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:46 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50520 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:46 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50520 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:50 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50520 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:26:31 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41026 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:30:47 | INFO | stdout | [32mINFO[0m:     127.0.0.1:34828 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:10 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41614 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:12 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41614 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:13 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41614 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:14 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41614 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:15 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41614 - "[1mPOST /v1/chat/completions HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 15:10:46 | ERROR | stderr | [32mINFO[0m:     Shutting down
+2025-12-30 15:10:46 | ERROR | stderr | [32mINFO[0m:     Waiting for application shutdown.
+2025-12-30 15:10:46 | ERROR | stderr | [32mINFO[0m:     Application shutdown complete.
+2025-12-30 15:10:46 | ERROR | stderr | [32mINFO[0m:     Finished server process [[36m143218[0m]
+2025-12-30 15:10:46 | ERROR | stderr | Traceback (most recent call last):
+2025-12-30 15:10:46 | ERROR | stderr |   File "/root/miniconda3/envs/cm/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+2025-12-30 15:10:46 | ERROR | stderr |     return _run_code(code, main_globals, None,
+2025-12-30 15:10:46 | ERROR | stderr |   File "/root/miniconda3/envs/cm/lib/python3.10/runpy.py", line 86, in _run_code
+2025-12-30 15:10:46 | ERROR | stderr |     exec(code, run_globals)
+2025-12-30 15:10:46 | ERROR | stderr |   File "/root/miniconda3/envs/cm/lib/python3.10/site-packages/fastchat/serve/openai_api_server.py", line 904, in <module>
+2025-12-30 15:10:46 | ERROR | stderr |     uvicorn.run(app, host=args.host, port=args.port, log_level="info")
+2025-12-30 15:10:46 | ERROR | stderr |   File "/root/miniconda3/envs/cm/lib/python3.10/site-packages/uvicorn/main.py", line 575, in run
+2025-12-30 15:10:46 | ERROR | stderr |     server.run()
+2025-12-30 15:10:46 | ERROR | stderr |   File "/root/miniconda3/envs/cm/lib/python3.10/site-packages/uvicorn/server.py", line 65, in run
+2025-12-30 15:10:46 | ERROR | stderr |     return asyncio.run(self.serve(sockets=sockets))
+2025-12-30 15:10:46 | ERROR | stderr |   File "/root/miniconda3/envs/cm/lib/python3.10/asyncio/runners.py", line 44, in run
+2025-12-30 15:10:46 | ERROR | stderr |     return loop.run_until_complete(main)
+2025-12-30 15:10:46 | ERROR | stderr |   File "uvloop/loop.pyx", line 1511, in uvloop.loop.Loop.run_until_complete
+2025-12-30 15:10:46 | ERROR | stderr |   File "uvloop/loop.pyx", line 1504, in uvloop.loop.Loop.run_until_complete
+2025-12-30 15:10:46 | ERROR | stderr |   File "uvloop/loop.pyx", line 1377, in uvloop.loop.Loop.run_forever
+2025-12-30 15:10:46 | ERROR | stderr |   File "uvloop/loop.pyx", line 555, in uvloop.loop.Loop._run
+2025-12-30 15:10:46 | ERROR | stderr |   File "uvloop/loop.pyx", line 474, in uvloop.loop.Loop._on_idle
+2025-12-30 15:10:46 | ERROR | stderr |   File "uvloop/cbhandles.pyx", line 83, in uvloop.loop.Handle._run
+2025-12-30 15:10:46 | ERROR | stderr |   File "uvloop/cbhandles.pyx", line 63, in uvloop.loop.Handle._run
+2025-12-30 15:10:46 | ERROR | stderr |   File "/root/miniconda3/envs/cm/lib/python3.10/site-packages/uvicorn/server.py", line 68, in serve
+2025-12-30 15:10:46 | ERROR | stderr |     with self.capture_signals():
+2025-12-30 15:10:46 | ERROR | stderr |   File "/root/miniconda3/envs/cm/lib/python3.10/contextlib.py", line 142, in __exit__
+2025-12-30 15:10:46 | ERROR | stderr |     next(self.gen)
+2025-12-30 15:10:46 | ERROR | stderr |   File "/root/miniconda3/envs/cm/lib/python3.10/site-packages/uvicorn/server.py", line 328, in capture_signals
+2025-12-30 15:10:46 | ERROR | stderr |     signal.raise_signal(captured_signal)
+2025-12-30 15:10:46 | ERROR | stderr | KeyboardInterrupt

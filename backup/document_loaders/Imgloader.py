@@ -1,0 +1,26 @@
+from typing import List
+from langchain.document_loaders.unstructured import UnstructuredFileLoader
+from rapidocr_onnxruntime import RapidOCR
+import nltk
+from configs import NLTK_DATA_PATH
+nltk.data.path = [NLTK_DATA_PATH] + nltk.data.path
+
+class RapidOCRLoader(UnstructuredFileLoader):
+    def _get_elements(self) -> List:
+        def img2text(filepath):
+            resp = ""
+            ocr = RapidOCR()
+            result, _ = ocr(filepath)
+            if result:
+                ocr_result = [line[1] for line in result]
+                resp += "\n".join(ocr_result)
+            return resp
+
+        text = img2text(self.file_path)
+        from unstructured.partition.text import partition_text
+        return partition_text(text=text, **self.unstructured_kwargs)
+
+if __name__ == "__main__":
+    loader = RapidOCRLoader(file_path="/root/autodl-tmp/CM_Chat/test_files/ocr.jpg")
+    docs = loader.load()
+    print(docs)

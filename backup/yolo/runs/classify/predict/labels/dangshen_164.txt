@@ -1,0 +1,5 @@
+0.87 dangshen
+0.10 baihe
+0.01 huaihua
+0.01 gouqi
+0.01 jinyinhua

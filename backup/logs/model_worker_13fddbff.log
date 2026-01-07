@@ -1,0 +1,13 @@
+2025-12-31 14:52:26 | INFO | model_worker | Loading the model ['Qwen-7B-CM'] on worker 13fddbff ...
+2025-12-31 14:52:27 | ERROR | stderr | Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]
+2025-12-31 14:52:28 | ERROR | stderr | Loading checkpoint shards:  12%|█▎        | 1/8 [00:00<00:03,  1.87it/s]
+2025-12-31 14:52:28 | ERROR | stderr | Loading checkpoint shards:  25%|██▌       | 2/8 [00:01<00:03,  1.96it/s]
+2025-12-31 14:52:29 | ERROR | stderr | Loading checkpoint shards:  38%|███▊      | 3/8 [00:01<00:02,  2.21it/s]
+2025-12-31 14:52:29 | ERROR | stderr | Loading checkpoint shards:  50%|█████     | 4/8 [00:01<00:01,  2.42it/s]
+2025-12-31 14:52:29 | ERROR | stderr | Loading checkpoint shards:  62%|██████▎   | 5/8 [00:02<00:01,  2.55it/s]
+2025-12-31 14:52:30 | ERROR | stderr | Loading checkpoint shards:  75%|███████▌  | 6/8 [00:02<00:00,  2.59it/s]
+2025-12-31 14:52:30 | ERROR | stderr | Loading checkpoint shards:  88%|████████▊ | 7/8 [00:02<00:00,  2.60it/s]
+2025-12-31 14:52:30 | ERROR | stderr | Loading checkpoint shards: 100%|██████████| 8/8 [00:03<00:00,  2.89it/s]
+2025-12-31 14:52:30 | ERROR | stderr | Loading checkpoint shards: 100%|██████████| 8/8 [00:03<00:00,  2.55it/s]
+2025-12-31 14:52:30 | ERROR | stderr | 
+2025-12-31 14:52:35 | INFO | model_worker | Register to controller

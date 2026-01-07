@@ -1,0 +1,863 @@
+2025-12-30 10:23:08 | INFO | controller | args: Namespace(host='127.0.0.1', port=21001, dispatch_method='shortest_queue', ssl=False)
+2025-12-30 10:23:08 | ERROR | stderr | [32mINFO[0m:     Started server process [[36m141971[0m]
+2025-12-30 10:23:08 | ERROR | stderr | [32mINFO[0m:     Waiting for application startup.
+2025-12-30 10:23:08 | ERROR | stderr | [32mINFO[0m:     Application startup complete.
+2025-12-30 10:23:08 | ERROR | stderr | [32mINFO[0m:     Uvicorn running on [1mhttp://127.0.0.1:21001[0m (Press CTRL+C to quit)
+2025-12-30 10:23:34 | INFO | controller | Register a new worker: http://127.0.0.1:8080
+2025-12-30 10:23:34 | INFO | controller | Register done: http://127.0.0.1:8080, {'model_names': ['qwen-1_8b-cm'], 'speed': 1, 'queue_length': 0}
+2025-12-30 10:23:34 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44650 - "[1mPOST /register_worker HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:24:19 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:24:19 | INFO | stdout | [32mINFO[0m:     127.0.0.1:48934 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:25:04 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:25:04 | INFO | stdout | [32mINFO[0m:     127.0.0.1:47160 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:25:19 | INFO | controller | Register a new worker: http://127.0.0.1:8080
+2025-12-30 10:25:19 | INFO | controller | Register done: http://127.0.0.1:8080, {'model_names': ['qwen-1_8b-cm'], 'speed': 1, 'queue_length': 0}
+2025-12-30 10:25:19 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35402 - "[1mPOST /refresh_all_workers HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:25:19 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35418 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:25:48 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [0.0], ret: http://127.0.0.1:8080
+2025-12-30 10:25:48 | INFO | stdout | [32mINFO[0m:     127.0.0.1:52198 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:25:49 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:25:49 | INFO | stdout | [32mINFO[0m:     127.0.0.1:52208 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:26:34 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:26:34 | INFO | stdout | [32mINFO[0m:     127.0.0.1:37906 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:27:19 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:27:19 | INFO | stdout | [32mINFO[0m:     127.0.0.1:51476 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:28:04 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:28:04 | INFO | stdout | [32mINFO[0m:     127.0.0.1:34476 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:28:49 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:28:49 | INFO | stdout | [32mINFO[0m:     127.0.0.1:53060 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:29:34 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:29:34 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58662 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:30:19 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:30:19 | INFO | stdout | [32mINFO[0m:     127.0.0.1:38036 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:31:04 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:31:04 | INFO | stdout | [32mINFO[0m:     127.0.0.1:51516 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:31:49 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:31:49 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44512 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:32:34 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:32:34 | INFO | stdout | [32mINFO[0m:     127.0.0.1:48466 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:33:19 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:33:19 | INFO | stdout | [32mINFO[0m:     127.0.0.1:36264 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:34:04 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:34:04 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54948 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:34:49 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:34:49 | INFO | stdout | [32mINFO[0m:     127.0.0.1:52512 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:35:34 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:35:34 | INFO | stdout | [32mINFO[0m:     127.0.0.1:49476 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:36:19 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:36:19 | INFO | stdout | [32mINFO[0m:     127.0.0.1:60730 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:37:04 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:37:04 | INFO | stdout | [32mINFO[0m:     127.0.0.1:36684 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:37:50 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:37:50 | INFO | stdout | [32mINFO[0m:     127.0.0.1:38322 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:38:35 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:38:35 | INFO | stdout | [32mINFO[0m:     127.0.0.1:48614 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:39:20 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:39:20 | INFO | stdout | [32mINFO[0m:     127.0.0.1:34020 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:40:05 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:40:05 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42194 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:40:50 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:40:50 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43142 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:41:35 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:41:35 | INFO | stdout | [32mINFO[0m:     127.0.0.1:53618 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:42:20 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:42:20 | INFO | stdout | [32mINFO[0m:     127.0.0.1:45408 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:43:05 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:43:05 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50924 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:43:50 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:43:50 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57502 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:44:35 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:44:35 | INFO | stdout | [32mINFO[0m:     127.0.0.1:56980 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:45:20 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:45:20 | INFO | stdout | [32mINFO[0m:     127.0.0.1:51864 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:46:05 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:46:05 | INFO | stdout | [32mINFO[0m:     127.0.0.1:56676 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:46:50 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:46:50 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57534 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:47:35 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:47:35 | INFO | stdout | [32mINFO[0m:     127.0.0.1:37546 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:48:20 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:48:20 | INFO | stdout | [32mINFO[0m:     127.0.0.1:47662 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:49:05 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:49:05 | INFO | stdout | [32mINFO[0m:     127.0.0.1:34452 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:49:50 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:49:50 | INFO | stdout | [32mINFO[0m:     127.0.0.1:59044 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:50:35 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:50:35 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55838 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:51:20 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:51:20 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54470 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:52:05 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:52:05 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41352 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:52:50 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:52:50 | INFO | stdout | [32mINFO[0m:     127.0.0.1:52072 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:53:35 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:53:35 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55940 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:54:21 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:54:21 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43756 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:55:06 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:55:06 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43424 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:55:51 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:55:51 | INFO | stdout | [32mINFO[0m:     127.0.0.1:36048 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:56:36 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:56:36 | INFO | stdout | [32mINFO[0m:     127.0.0.1:46276 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:57:21 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:57:21 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58460 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:58:06 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:58:06 | INFO | stdout | [32mINFO[0m:     127.0.0.1:48878 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:58:51 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:58:51 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40956 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 10:59:36 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 10:59:36 | INFO | stdout | [32mINFO[0m:     127.0.0.1:60686 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:00:21 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:00:21 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40338 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:01:06 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:01:06 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44654 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:01:51 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:01:51 | INFO | stdout | [32mINFO[0m:     127.0.0.1:46272 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:02:36 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:02:36 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43302 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:03:21 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:03:21 | INFO | stdout | [32mINFO[0m:     127.0.0.1:48434 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:04:06 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:04:06 | INFO | stdout | [32mINFO[0m:     127.0.0.1:38984 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:04:51 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:04:51 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33092 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:05:25 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43400 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:05:36 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:05:36 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40454 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:06:08 | INFO | controller | args: Namespace(host='127.0.0.1', port=21001, dispatch_method='shortest_queue', ssl=False)
+2025-12-30 11:06:08 | ERROR | stderr | [32mINFO[0m:     Started server process [[36m143066[0m]
+2025-12-30 11:06:08 | ERROR | stderr | [32mINFO[0m:     Waiting for application startup.
+2025-12-30 11:06:08 | ERROR | stderr | [32mINFO[0m:     Application startup complete.
+2025-12-30 11:06:08 | ERROR | stderr | [32mINFO[0m:     Uvicorn running on [1mhttp://127.0.0.1:21001[0m (Press CTRL+C to quit)
+2025-12-30 11:06:29 | INFO | controller | Register a new worker: http://127.0.0.1:8080
+2025-12-30 11:06:29 | INFO | controller | Register done: http://127.0.0.1:8080, {'model_names': ['Qwen'], 'speed': 1, 'queue_length': 0}
+2025-12-30 11:06:29 | INFO | stdout | [32mINFO[0m:     127.0.0.1:52848 - "[1mPOST /register_worker HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:06:34 | INFO | stdout | [32mINFO[0m:     127.0.0.1:52864 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:06:34 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [0.0], ret: http://127.0.0.1:8080
+2025-12-30 11:06:34 | INFO | stdout | [32mINFO[0m:     127.0.0.1:52880 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:07:14 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:07:14 | INFO | stdout | [32mINFO[0m:     127.0.0.1:56508 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:07:59 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:07:59 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40224 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:08:09 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42846 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:08:09 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [0.0], ret: http://127.0.0.1:8080
+2025-12-30 11:08:09 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42850 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:08:12 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42860 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:08:12 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [1.0], ret: http://127.0.0.1:8080
+2025-12-30 11:08:12 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42866 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:08:14 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42874 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:08:14 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [2.0], ret: http://127.0.0.1:8080
+2025-12-30 11:08:14 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42878 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:08:16 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42882 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:08:16 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [3.0], ret: http://127.0.0.1:8080
+2025-12-30 11:08:16 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42886 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:08:20 | INFO | stdout | [32mINFO[0m:     127.0.0.1:56046 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:08:20 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [4.0], ret: http://127.0.0.1:8080
+2025-12-30 11:08:20 | INFO | stdout | [32mINFO[0m:     127.0.0.1:56062 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:08:44 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:08:44 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33866 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:09:29 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:09:29 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33756 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:10:14 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:10:14 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41460 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:10:59 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:10:59 | INFO | stdout | [32mINFO[0m:     127.0.0.1:53174 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:11:44 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:11:44 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57384 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:12:25 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35584 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:12:25 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [0.0], ret: http://127.0.0.1:8080
+2025-12-30 11:12:25 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35596 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:12:29 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:12:29 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44758 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:14 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:13:14 | INFO | stdout | [32mINFO[0m:     127.0.0.1:47432 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:25 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44892 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:25 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [0.0], ret: http://127.0.0.1:8080
+2025-12-30 11:13:25 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44902 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:27 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55084 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:27 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [1.0], ret: http://127.0.0.1:8080
+2025-12-30 11:13:27 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55090 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:28 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55098 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:28 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [2.0], ret: http://127.0.0.1:8080
+2025-12-30 11:13:28 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55110 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:31 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55126 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:31 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [3.0], ret: http://127.0.0.1:8080
+2025-12-30 11:13:31 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55132 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:32 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55136 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:32 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [4.0], ret: http://127.0.0.1:8080
+2025-12-30 11:13:32 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55140 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:33 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55152 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:33 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [5.0], ret: http://127.0.0.1:8080
+2025-12-30 11:13:33 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55168 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:35 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55176 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:35 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [6.0], ret: http://127.0.0.1:8080
+2025-12-30 11:13:35 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55182 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:36 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55730 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:36 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [7.0], ret: http://127.0.0.1:8080
+2025-12-30 11:13:36 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55746 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:39 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55754 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:39 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [8.0], ret: http://127.0.0.1:8080
+2025-12-30 11:13:39 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55764 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:42 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55766 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:42 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [9.0], ret: http://127.0.0.1:8080
+2025-12-30 11:13:42 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55780 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:46 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55784 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:46 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [10.0], ret: http://127.0.0.1:8080
+2025-12-30 11:13:46 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55792 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:46 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50012 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:46 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [11.0], ret: http://127.0.0.1:8080
+2025-12-30 11:13:46 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50016 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:13:59 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:13:59 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54476 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:14:44 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:14:44 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40058 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:15:29 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:15:29 | INFO | stdout | [32mINFO[0m:     127.0.0.1:60310 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:16:15 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:16:15 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42148 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:17:00 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:17:00 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50298 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:17:45 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:17:45 | INFO | stdout | [32mINFO[0m:     127.0.0.1:39464 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:18:30 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:18:30 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43524 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:19:15 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:19:15 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33752 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:20:00 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:20:00 | INFO | stdout | [32mINFO[0m:     127.0.0.1:38902 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:20:45 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:20:45 | INFO | stdout | [32mINFO[0m:     127.0.0.1:51550 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:21:30 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:21:30 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43210 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:22:15 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:22:15 | INFO | stdout | [32mINFO[0m:     127.0.0.1:48720 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:23:00 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:23:00 | INFO | stdout | [32mINFO[0m:     127.0.0.1:60982 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:23:45 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:23:45 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33358 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:24:30 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:24:30 | INFO | stdout | [32mINFO[0m:     127.0.0.1:36280 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:25:15 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:25:15 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57450 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:26:00 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:26:00 | INFO | stdout | [32mINFO[0m:     127.0.0.1:53162 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:26:30 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50032 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:26:30 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [0.0], ret: http://127.0.0.1:8080
+2025-12-30 11:26:30 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50048 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:26:45 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:26:45 | INFO | stdout | [32mINFO[0m:     127.0.0.1:47650 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:27:30 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:27:30 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44892 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:28:15 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:28:15 | INFO | stdout | [32mINFO[0m:     127.0.0.1:59632 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:29:00 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:29:00 | INFO | stdout | [32mINFO[0m:     127.0.0.1:60482 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:29:45 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:29:45 | INFO | stdout | [32mINFO[0m:     127.0.0.1:53080 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:30:30 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:30:30 | INFO | stdout | [32mINFO[0m:     127.0.0.1:56508 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:30:46 | INFO | stdout | [32mINFO[0m:     127.0.0.1:56140 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:30:46 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [0.0], ret: http://127.0.0.1:8080
+2025-12-30 11:30:46 | INFO | stdout | [32mINFO[0m:     127.0.0.1:56150 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:31:15 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:31:15 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35374 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:00 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:32:00 | INFO | stdout | [32mINFO[0m:     127.0.0.1:37730 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:09 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44232 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:09 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [0.0], ret: http://127.0.0.1:8080
+2025-12-30 11:32:09 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44240 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:10 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44248 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:10 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [1.0], ret: http://127.0.0.1:8080
+2025-12-30 11:32:10 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44252 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:12 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44262 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:12 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [2.0], ret: http://127.0.0.1:8080
+2025-12-30 11:32:12 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44274 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:13 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44284 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:13 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [3.0], ret: http://127.0.0.1:8080
+2025-12-30 11:32:13 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44300 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:14 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44310 - "[1mPOST /list_models HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:14 | INFO | controller | names: ['http://127.0.0.1:8080'], queue_lens: [4.0], ret: http://127.0.0.1:8080
+2025-12-30 11:32:14 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44316 - "[1mPOST /get_worker_address HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:32:45 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:32:45 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58512 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:33:31 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:33:31 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40332 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:34:16 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:34:16 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50814 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:35:01 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:35:01 | INFO | stdout | [32mINFO[0m:     127.0.0.1:49056 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:35:46 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:35:46 | INFO | stdout | [32mINFO[0m:     127.0.0.1:49374 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:36:31 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:36:31 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44980 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:37:16 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:37:16 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55334 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:38:01 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:38:01 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33262 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:38:46 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:38:46 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43840 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:39:31 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:39:31 | INFO | stdout | [32mINFO[0m:     127.0.0.1:49246 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:40:16 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:40:16 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42442 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:41:01 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:41:01 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40272 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:41:46 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:41:46 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58852 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:42:31 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:42:31 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42038 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:43:16 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:43:16 | INFO | stdout | [32mINFO[0m:     127.0.0.1:46430 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:44:01 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:44:01 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57062 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:44:46 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:44:46 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43890 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:45:31 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:45:31 | INFO | stdout | [32mINFO[0m:     127.0.0.1:38566 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:46:16 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:46:16 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43182 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:47:01 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:47:01 | INFO | stdout | [32mINFO[0m:     127.0.0.1:49614 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:47:46 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:47:46 | INFO | stdout | [32mINFO[0m:     127.0.0.1:49020 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:48:31 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:48:31 | INFO | stdout | [32mINFO[0m:     127.0.0.1:60302 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:49:16 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:49:16 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41856 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:50:02 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:50:02 | INFO | stdout | [32mINFO[0m:     127.0.0.1:38670 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:50:47 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:50:47 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42592 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:51:32 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:51:32 | INFO | stdout | [32mINFO[0m:     127.0.0.1:47190 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:52:17 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:52:17 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35308 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:53:02 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:53:02 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43914 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:53:47 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:53:47 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33658 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:54:32 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:54:32 | INFO | stdout | [32mINFO[0m:     127.0.0.1:51562 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:55:17 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:55:17 | INFO | stdout | [32mINFO[0m:     127.0.0.1:46464 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:56:02 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:56:02 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55838 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:56:47 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:56:47 | INFO | stdout | [32mINFO[0m:     127.0.0.1:46856 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:57:32 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:57:32 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35658 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:58:17 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:58:17 | INFO | stdout | [32mINFO[0m:     127.0.0.1:59768 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:59:02 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:59:02 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40014 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 11:59:47 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 11:59:47 | INFO | stdout | [32mINFO[0m:     127.0.0.1:53644 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:00:32 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:00:32 | INFO | stdout | [32mINFO[0m:     127.0.0.1:56416 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:01:17 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:01:17 | INFO | stdout | [32mINFO[0m:     127.0.0.1:38086 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:02:02 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:02:02 | INFO | stdout | [32mINFO[0m:     127.0.0.1:59538 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:02:47 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:02:47 | INFO | stdout | [32mINFO[0m:     127.0.0.1:60452 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:03:32 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:03:32 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44466 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:04:17 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:04:17 | INFO | stdout | [32mINFO[0m:     127.0.0.1:38892 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:05:03 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:05:03 | INFO | stdout | [32mINFO[0m:     127.0.0.1:53926 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:05:48 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:05:48 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57220 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:06:33 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:06:33 | INFO | stdout | [32mINFO[0m:     127.0.0.1:34794 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:07:18 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:07:18 | INFO | stdout | [32mINFO[0m:     127.0.0.1:38344 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:08:03 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:08:03 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54354 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:08:48 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:08:48 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42446 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:09:33 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:09:33 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41708 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:10:18 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:10:18 | INFO | stdout | [32mINFO[0m:     127.0.0.1:51010 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:11:03 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:11:03 | INFO | stdout | [32mINFO[0m:     127.0.0.1:48866 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:11:48 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:11:48 | INFO | stdout | [32mINFO[0m:     127.0.0.1:59558 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:12:33 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:12:33 | INFO | stdout | [32mINFO[0m:     127.0.0.1:36472 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:13:18 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:13:18 | INFO | stdout | [32mINFO[0m:     127.0.0.1:51284 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:14:03 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:14:03 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40358 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:14:48 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:14:48 | INFO | stdout | [32mINFO[0m:     127.0.0.1:45614 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:15:33 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:15:33 | INFO | stdout | [32mINFO[0m:     127.0.0.1:39830 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:16:18 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:16:18 | INFO | stdout | [32mINFO[0m:     127.0.0.1:51048 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:17:03 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:17:03 | INFO | stdout | [32mINFO[0m:     127.0.0.1:46096 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:17:48 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:17:48 | INFO | stdout | [32mINFO[0m:     127.0.0.1:45956 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:18:33 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:18:33 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57138 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:19:18 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:19:18 | INFO | stdout | [32mINFO[0m:     127.0.0.1:52358 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:20:04 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:20:04 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35520 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:20:49 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:20:49 | INFO | stdout | [32mINFO[0m:     127.0.0.1:46408 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:21:34 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:21:34 | INFO | stdout | [32mINFO[0m:     127.0.0.1:51448 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:22:19 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:22:19 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40030 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:23:04 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:23:04 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33606 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:23:49 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:23:49 | INFO | stdout | [32mINFO[0m:     127.0.0.1:47976 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:24:34 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:24:34 | INFO | stdout | [32mINFO[0m:     127.0.0.1:46126 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:25:19 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:25:19 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35128 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:26:04 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:26:04 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44602 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:26:49 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:26:49 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55246 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:27:34 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:27:34 | INFO | stdout | [32mINFO[0m:     127.0.0.1:45900 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:28:19 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:28:19 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35336 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:29:04 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:29:04 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54238 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:29:49 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:29:49 | INFO | stdout | [32mINFO[0m:     127.0.0.1:59596 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:30:34 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:30:34 | INFO | stdout | [32mINFO[0m:     127.0.0.1:47250 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:31:19 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:31:19 | INFO | stdout | [32mINFO[0m:     127.0.0.1:45044 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:32:04 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:32:04 | INFO | stdout | [32mINFO[0m:     127.0.0.1:48280 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:32:49 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:32:49 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43096 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:33:34 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:33:34 | INFO | stdout | [32mINFO[0m:     127.0.0.1:45462 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:34:19 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:34:19 | INFO | stdout | [32mINFO[0m:     127.0.0.1:37904 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:35:04 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:35:04 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58560 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:35:49 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:35:49 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55634 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:36:34 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:36:34 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54918 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:37:20 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:37:20 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44554 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:38:05 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:38:05 | INFO | stdout | [32mINFO[0m:     127.0.0.1:47132 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:38:50 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:38:50 | INFO | stdout | [32mINFO[0m:     127.0.0.1:37534 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:39:35 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:39:35 | INFO | stdout | [32mINFO[0m:     127.0.0.1:51638 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:40:20 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:40:20 | INFO | stdout | [32mINFO[0m:     127.0.0.1:38698 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:41:05 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:41:05 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55504 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:41:50 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:41:50 | INFO | stdout | [32mINFO[0m:     127.0.0.1:59076 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:42:35 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:42:35 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35056 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:43:20 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:43:20 | INFO | stdout | [32mINFO[0m:     127.0.0.1:48432 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:44:05 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:44:05 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35464 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:44:50 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:44:50 | INFO | stdout | [32mINFO[0m:     127.0.0.1:46094 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:45:35 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:45:35 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35906 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:46:20 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:46:20 | INFO | stdout | [32mINFO[0m:     127.0.0.1:36156 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:47:05 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:47:05 | INFO | stdout | [32mINFO[0m:     127.0.0.1:60470 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:47:50 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:47:50 | INFO | stdout | [32mINFO[0m:     127.0.0.1:46612 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:48:35 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:48:35 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44202 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:49:20 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:49:20 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50398 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:50:05 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:50:05 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50958 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:50:50 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:50:50 | INFO | stdout | [32mINFO[0m:     127.0.0.1:36878 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:51:35 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:51:35 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54876 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:52:20 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:52:20 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42276 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:53:06 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:53:06 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58888 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:53:51 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:53:51 | INFO | stdout | [32mINFO[0m:     127.0.0.1:51048 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:54:36 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:54:36 | INFO | stdout | [32mINFO[0m:     127.0.0.1:52396 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:55:21 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:55:21 | INFO | stdout | [32mINFO[0m:     127.0.0.1:37352 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:56:06 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:56:06 | INFO | stdout | [32mINFO[0m:     127.0.0.1:45454 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:56:51 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:56:51 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57024 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:57:36 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:57:36 | INFO | stdout | [32mINFO[0m:     127.0.0.1:45988 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:58:21 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:58:21 | INFO | stdout | [32mINFO[0m:     127.0.0.1:36420 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:59:06 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:59:06 | INFO | stdout | [32mINFO[0m:     127.0.0.1:52678 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 12:59:51 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 12:59:51 | INFO | stdout | [32mINFO[0m:     127.0.0.1:34404 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:00:36 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:00:36 | INFO | stdout | [32mINFO[0m:     127.0.0.1:39232 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:01:21 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:01:21 | INFO | stdout | [32mINFO[0m:     127.0.0.1:48422 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:02:06 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:02:06 | INFO | stdout | [32mINFO[0m:     127.0.0.1:45516 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:02:51 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:02:51 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55852 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:03:36 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:03:36 | INFO | stdout | [32mINFO[0m:     127.0.0.1:34458 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:04:21 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:04:21 | INFO | stdout | [32mINFO[0m:     127.0.0.1:38296 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:05:06 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:05:06 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55658 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:05:51 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:05:51 | INFO | stdout | [32mINFO[0m:     127.0.0.1:51812 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:06:36 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:06:36 | INFO | stdout | [32mINFO[0m:     127.0.0.1:47818 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:07:21 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:07:21 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54584 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:08:06 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:08:06 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42436 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:08:52 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:08:52 | INFO | stdout | [32mINFO[0m:     127.0.0.1:53440 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:09:37 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:09:37 | INFO | stdout | [32mINFO[0m:     127.0.0.1:39934 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:10:22 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:10:22 | INFO | stdout | [32mINFO[0m:     127.0.0.1:47692 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:11:07 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:11:07 | INFO | stdout | [32mINFO[0m:     127.0.0.1:59326 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:11:52 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:11:52 | INFO | stdout | [32mINFO[0m:     127.0.0.1:39446 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:12:37 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:12:37 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50428 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:13:22 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:13:22 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57920 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:14:07 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:14:07 | INFO | stdout | [32mINFO[0m:     127.0.0.1:45172 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:14:52 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:14:52 | INFO | stdout | [32mINFO[0m:     127.0.0.1:59458 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:15:37 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:15:37 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40912 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:16:22 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:16:22 | INFO | stdout | [32mINFO[0m:     127.0.0.1:49064 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:17:07 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:17:07 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54664 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:17:52 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:17:52 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57004 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:18:37 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:18:37 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58100 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:19:22 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:19:22 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58132 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:20:07 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:20:07 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33652 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:20:52 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:20:52 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40494 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:21:37 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:21:37 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40094 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:22:22 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:22:22 | INFO | stdout | [32mINFO[0m:     127.0.0.1:56492 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:23:07 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:23:07 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55694 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:23:52 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:23:52 | INFO | stdout | [32mINFO[0m:     127.0.0.1:53456 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:24:37 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:24:37 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58614 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:25:23 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:25:23 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54360 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:26:08 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:26:08 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42318 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:26:53 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:26:53 | INFO | stdout | [32mINFO[0m:     127.0.0.1:59598 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:27:38 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:27:38 | INFO | stdout | [32mINFO[0m:     127.0.0.1:36610 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:28:23 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:28:23 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58008 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:29:08 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:29:08 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58396 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:29:53 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:29:53 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43102 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:30:38 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:30:38 | INFO | stdout | [32mINFO[0m:     127.0.0.1:49634 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:31:23 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:31:23 | INFO | stdout | [32mINFO[0m:     127.0.0.1:37324 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:32:08 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:32:08 | INFO | stdout | [32mINFO[0m:     127.0.0.1:60804 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:32:53 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:32:53 | INFO | stdout | [32mINFO[0m:     127.0.0.1:36228 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:33:38 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:33:38 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55208 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:34:23 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:34:23 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33424 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:35:08 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:35:08 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43800 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:35:53 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:35:53 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57654 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:36:38 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:36:38 | INFO | stdout | [32mINFO[0m:     127.0.0.1:52260 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:37:23 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:37:23 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57486 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:38:08 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:38:08 | INFO | stdout | [32mINFO[0m:     127.0.0.1:52764 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:38:53 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:38:53 | INFO | stdout | [32mINFO[0m:     127.0.0.1:56782 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:39:38 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:39:38 | INFO | stdout | [32mINFO[0m:     127.0.0.1:60752 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:40:23 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:40:23 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35542 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:41:09 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:41:09 | INFO | stdout | [32mINFO[0m:     127.0.0.1:51506 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:41:54 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:41:54 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50014 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:42:39 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:42:39 | INFO | stdout | [32mINFO[0m:     127.0.0.1:37344 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:43:24 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:43:24 | INFO | stdout | [32mINFO[0m:     127.0.0.1:53444 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:44:09 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:44:09 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40804 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:44:54 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:44:54 | INFO | stdout | [32mINFO[0m:     127.0.0.1:36916 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:45:39 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:45:39 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42662 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:46:24 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:46:24 | INFO | stdout | [32mINFO[0m:     127.0.0.1:47330 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:47:09 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:47:09 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35850 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:47:54 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:47:54 | INFO | stdout | [32mINFO[0m:     127.0.0.1:47178 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:48:39 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:48:39 | INFO | stdout | [32mINFO[0m:     127.0.0.1:48268 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:49:24 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:49:24 | INFO | stdout | [32mINFO[0m:     127.0.0.1:56764 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:50:09 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:50:09 | INFO | stdout | [32mINFO[0m:     127.0.0.1:45450 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:50:54 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:50:54 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43064 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:51:39 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:51:39 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58550 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:52:24 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:52:24 | INFO | stdout | [32mINFO[0m:     127.0.0.1:49976 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:53:09 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:53:09 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55572 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:53:54 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:53:54 | INFO | stdout | [32mINFO[0m:     127.0.0.1:52754 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:54:39 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:54:39 | INFO | stdout | [32mINFO[0m:     127.0.0.1:49984 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:55:24 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:55:24 | INFO | stdout | [32mINFO[0m:     127.0.0.1:39296 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:56:09 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:56:09 | INFO | stdout | [32mINFO[0m:     127.0.0.1:47958 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:56:55 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:56:55 | INFO | stdout | [32mINFO[0m:     127.0.0.1:37474 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:57:40 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:57:40 | INFO | stdout | [32mINFO[0m:     127.0.0.1:53844 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:58:25 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:58:25 | INFO | stdout | [32mINFO[0m:     127.0.0.1:34064 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:59:10 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:59:10 | INFO | stdout | [32mINFO[0m:     127.0.0.1:39392 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 13:59:55 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 13:59:55 | INFO | stdout | [32mINFO[0m:     127.0.0.1:59348 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:00:40 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:00:40 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54318 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:01:25 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:01:25 | INFO | stdout | [32mINFO[0m:     127.0.0.1:60556 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:02:10 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:02:10 | INFO | stdout | [32mINFO[0m:     127.0.0.1:38692 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:02:55 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:02:55 | INFO | stdout | [32mINFO[0m:     127.0.0.1:44276 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:03:40 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:03:40 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40696 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:04:25 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:04:25 | INFO | stdout | [32mINFO[0m:     127.0.0.1:38234 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:05:10 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:05:10 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50046 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:05:55 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:05:55 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41180 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:06:40 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:06:40 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57958 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:07:25 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:07:25 | INFO | stdout | [32mINFO[0m:     127.0.0.1:50718 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:08:10 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:08:10 | INFO | stdout | [32mINFO[0m:     127.0.0.1:46432 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:08:55 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:08:55 | INFO | stdout | [32mINFO[0m:     127.0.0.1:34034 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:09:40 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:09:40 | INFO | stdout | [32mINFO[0m:     127.0.0.1:39734 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:10:25 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:10:25 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57778 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:11:10 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:11:10 | INFO | stdout | [32mINFO[0m:     127.0.0.1:45814 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:11:55 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:11:55 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42216 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:12:41 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:12:41 | INFO | stdout | [32mINFO[0m:     127.0.0.1:54380 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:13:26 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:13:26 | INFO | stdout | [32mINFO[0m:     127.0.0.1:48524 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:14:11 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:14:11 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41614 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:14:56 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:14:56 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58462 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:15:41 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:15:41 | INFO | stdout | [32mINFO[0m:     127.0.0.1:37396 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:16:26 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:16:26 | INFO | stdout | [32mINFO[0m:     127.0.0.1:37142 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:17:11 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:17:11 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41348 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:17:56 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:17:56 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42660 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:18:41 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:18:41 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33662 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:19:26 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:19:26 | INFO | stdout | [32mINFO[0m:     127.0.0.1:39476 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:20:11 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:20:11 | INFO | stdout | [32mINFO[0m:     127.0.0.1:52342 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:20:56 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:20:56 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43568 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:21:41 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:21:41 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40988 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:22:26 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:22:26 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58874 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:23:11 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:23:11 | INFO | stdout | [32mINFO[0m:     127.0.0.1:59786 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:23:56 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:23:56 | INFO | stdout | [32mINFO[0m:     127.0.0.1:48230 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:24:41 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:24:41 | INFO | stdout | [32mINFO[0m:     127.0.0.1:49992 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:25:26 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:25:26 | INFO | stdout | [32mINFO[0m:     127.0.0.1:39292 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:26:11 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:26:11 | INFO | stdout | [32mINFO[0m:     127.0.0.1:34844 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:26:56 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:26:56 | INFO | stdout | [32mINFO[0m:     127.0.0.1:56710 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:27:41 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:27:41 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57520 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:28:27 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:28:27 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58632 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:29:12 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:29:12 | INFO | stdout | [32mINFO[0m:     127.0.0.1:52452 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:29:57 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:29:57 | INFO | stdout | [32mINFO[0m:     127.0.0.1:49812 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:30:42 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:30:42 | INFO | stdout | [32mINFO[0m:     127.0.0.1:52986 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:31:27 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:31:27 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57568 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:32:12 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:32:12 | INFO | stdout | [32mINFO[0m:     127.0.0.1:34556 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:32:57 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:32:57 | INFO | stdout | [32mINFO[0m:     127.0.0.1:48756 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:33:42 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:33:42 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33886 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:34:27 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:34:27 | INFO | stdout | [32mINFO[0m:     127.0.0.1:38280 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:35:12 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:35:12 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42052 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:35:57 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:35:57 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41702 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:36:42 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:36:42 | INFO | stdout | [32mINFO[0m:     127.0.0.1:36760 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:37:27 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:37:27 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33804 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:38:12 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:38:12 | INFO | stdout | [32mINFO[0m:     127.0.0.1:34280 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:38:57 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:38:57 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58338 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:39:42 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:39:42 | INFO | stdout | [32mINFO[0m:     127.0.0.1:47294 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:40:27 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:40:27 | INFO | stdout | [32mINFO[0m:     127.0.0.1:45074 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:41:12 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:41:12 | INFO | stdout | [32mINFO[0m:     127.0.0.1:39492 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:41:57 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:41:57 | INFO | stdout | [32mINFO[0m:     127.0.0.1:58564 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:42:42 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:42:42 | INFO | stdout | [32mINFO[0m:     127.0.0.1:45654 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:43:28 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:43:28 | INFO | stdout | [32mINFO[0m:     127.0.0.1:42118 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:44:13 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:44:13 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43348 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:44:58 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:44:58 | INFO | stdout | [32mINFO[0m:     127.0.0.1:55398 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:45:43 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:45:43 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41658 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:46:28 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:46:28 | INFO | stdout | [32mINFO[0m:     127.0.0.1:37224 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:47:13 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:47:13 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41550 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:47:58 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:47:58 | INFO | stdout | [32mINFO[0m:     127.0.0.1:45924 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:48:43 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:48:43 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57602 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:49:28 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:49:28 | INFO | stdout | [32mINFO[0m:     127.0.0.1:47304 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:50:13 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:50:13 | INFO | stdout | [32mINFO[0m:     127.0.0.1:60952 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:50:58 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:50:58 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35196 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:51:43 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:51:43 | INFO | stdout | [32mINFO[0m:     127.0.0.1:36298 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:52:28 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:52:28 | INFO | stdout | [32mINFO[0m:     127.0.0.1:48054 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:53:13 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:53:13 | INFO | stdout | [32mINFO[0m:     127.0.0.1:40482 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:53:58 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:53:58 | INFO | stdout | [32mINFO[0m:     127.0.0.1:51784 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:54:43 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:54:43 | INFO | stdout | [32mINFO[0m:     127.0.0.1:38728 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:55:28 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:55:28 | INFO | stdout | [32mINFO[0m:     127.0.0.1:56166 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:56:13 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:56:13 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43698 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:56:58 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:56:58 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57722 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:57:43 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:57:43 | INFO | stdout | [32mINFO[0m:     127.0.0.1:60172 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:58:28 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:58:28 | INFO | stdout | [32mINFO[0m:     127.0.0.1:56836 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:59:13 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:59:13 | INFO | stdout | [32mINFO[0m:     127.0.0.1:37836 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 14:59:59 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 14:59:59 | INFO | stdout | [32mINFO[0m:     127.0.0.1:46266 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 15:00:44 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 15:00:44 | INFO | stdout | [32mINFO[0m:     127.0.0.1:59838 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 15:01:29 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 15:01:29 | INFO | stdout | [32mINFO[0m:     127.0.0.1:59496 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 15:02:14 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 15:02:14 | INFO | stdout | [32mINFO[0m:     127.0.0.1:48318 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 15:02:59 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 15:02:59 | INFO | stdout | [32mINFO[0m:     127.0.0.1:59646 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 15:03:44 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 15:03:44 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33518 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 15:04:29 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 15:04:29 | INFO | stdout | [32mINFO[0m:     127.0.0.1:49578 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 15:05:14 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 15:05:14 | INFO | stdout | [32mINFO[0m:     127.0.0.1:43922 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 15:05:59 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 15:05:59 | INFO | stdout | [32mINFO[0m:     127.0.0.1:53452 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 15:06:44 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 15:06:44 | INFO | stdout | [32mINFO[0m:     127.0.0.1:60710 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 15:07:29 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 15:07:29 | INFO | stdout | [32mINFO[0m:     127.0.0.1:46548 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 15:08:14 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 15:08:14 | INFO | stdout | [32mINFO[0m:     127.0.0.1:57188 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 15:08:59 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 15:08:59 | INFO | stdout | [32mINFO[0m:     127.0.0.1:41030 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 15:09:44 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 15:09:44 | INFO | stdout | [32mINFO[0m:     127.0.0.1:35978 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2025-12-30 15:10:29 | INFO | controller | Receive heart beat. http://127.0.0.1:8080
+2025-12-30 15:10:29 | INFO | stdout | [32mINFO[0m:     127.0.0.1:33188 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
